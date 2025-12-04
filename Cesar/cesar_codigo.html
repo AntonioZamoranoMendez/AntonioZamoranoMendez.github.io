@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cesar</title>
+    <script src="js/functions.js"></script>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body onload="cargarSelects()">
+    <h1>Algoritmo de cifrado de Julio Cesar</h1>
+    <p style="display: inline; vertical-align: top;">
+        Mensaje original:
+    </p>
+    <textarea name="" id="txtAreaEncript" rows="20" style="resize: none; width: 80%;" onkeyup="convertirMayus(this)"
+        onkeydown="validarContenido(event)">
+    </textarea>
+    <br>
+    key:
+    <br>
+    <select name="" id="key1"></select>
+    <select name="" id="key2"></select>
+    <select name="" id="key3"></select>
+    <select name="" id="key4"></select>
+    <select name="" id="key5"></select>
+    <select name="" id="key6"></select>
+    <br>
+    <br>
+    <input type="button" value="Ejemplo" onclick="ejemplo()">
+    <input type="button" value="Encriptar" onclick="encriptar()">
+    <input type="button" value="Guardar" onclick="guardar()">
+    <input type="button" value="Guardar Llave" onclick="guardarKeys()">
+    <br>
+    <br>
+    <p style="display: inline; vertical-align: top;">
+        Mensaje encriptado:
+    </p>
+    <textarea name="" id="txtAreaEncripted" rows="20" style="resize: none; width: 80%;" disabled></textarea>
+</body>
+
+</html>
